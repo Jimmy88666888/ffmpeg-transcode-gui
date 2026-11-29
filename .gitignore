@@ -1,0 +1,9 @@
+# 运行时配置
+ffmpeg_gui_config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 转码中间文件
+*.part
